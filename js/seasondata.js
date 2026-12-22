@@ -5,8 +5,9 @@ SEASON_STAGES=[
   {id:"MSI",kind:"intl",name:"MSI",start:[4,13]},
   {id:"S2",kind:"split",name:"Split 2",start:[5,1]},
   {id:"WORLDS",kind:"intl",name:"Worlds",start:[9,2]},
-  {id:"CPB",kind:"intl",name:"Copa CBLOL",start:[10,1]},
-  {id:"CPA",kind:"intl",name:"Copa Americas",start:[11,4]}
+  {id:"DMC",kind:"intl",name:"Demacia Cup",start:[10,1]},
+  {id:"CPB",kind:"intl",name:"Copa CBLOL",start:[10,20]},
+  {id:"CPA",kind:"intl",name:"Copa Americas",start:[11,8]}
 ];
 (function e(i){
   Object.values(i).forEach(t=>{

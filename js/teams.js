@@ -125,32 +125,31 @@ const TEAMS_BY_REGION = {
       ]
     },
     {
-      id: "CBLOL11",
-      name: "CBLOL 11",
-      logo: "assets/img/teams/CBLOL11.webp",
+       id: "KBMIDL",
+      name: "KaBuM! IDL",
+      logo: "assets/img/teams/KBMIDL.webp",
       power: 60,
       region: "BR",
       players: [
-        { name: "CBLOL11 Top", lane: "Top", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CBLOL11 Jungle", lane: "Jungle", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CBLOL11 Mid", lane: "Mid", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CBLOL11 ADC", lane: "ADC", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CBLOL11 Support", lane: "Support", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false }
+        { name: "Yupps", lane: "Top", isStarter: true, over: 73, age: 24, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
+        { name: "Scary", lane: "Jungle", isStarter: true, over: 76, age: 23, nat: "", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: true, isListed: false },
+        { name: "Grevthar", lane: "Mid", isStarter: true, over: 74, age: 27, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
+        { name: "Kojima", lane: "ADC", isStarter: true, over: 76, age: 22, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
+        { name: "Guigs", lane: "Support", isStarter: true, over: 76, age: 27, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false }
       ]
     },
-    {
-      id: "CBLOL12",
-      name: "CBLOL 12",
-      logo: "assets/img/teams/CBLOL12.webp",
-      power: 60,
-      region: "BR",
-      players: [
-        { name: "CBLOL12 Top", lane: "Top", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CBLOL12 Jungle", lane: "Jungle", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CBLOL12 Mid", lane: "Mid", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CBLOL12 ADC", lane: "ADC", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CBLOL12 Support", lane: "Support", isStarter: true, over: 77, age: 20, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false }
-      ]
+    {  id: "ESTRAL",
+  name: "Estral Esports",
+  logo: "assets/img/teams/ESTRAL.webp",
+  power: 66,
+  region: "BR",
+  players: [
+    { name: "Bwipo", lane: "Top", isStarter: true, over: 81, age: 28, nat: "be", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: true, isListed: false },
+    { name: "Oddie", lane: "Jungle", isStarter: true, over: 77, age: 29, nat: "pe", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
+    { name: "Envy", lane: "Mid", isStarter: true, over: 77, age: 28, nat: "", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: true, isListed: false },
+    { name: "Brance", lane: "ADC", isStarter: true, over: 78, age: 22, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
+    { name: "Telas", lane: "Support", isStarter: true, over: 76, age: 22, nat: "br", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false }
+  ]
     }
   ],
 
@@ -468,61 +467,37 @@ const TEAMS_BY_REGION = {
         { name: "Crisp", lane: "Support", isStarter: true, over: 84, age: 24, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false }
       ]
     },
+   {
+  id: "UP",
+  name: "Ultra Prime",
+  logo: "assets/img/teams/UP.webp",
+  power: 60,
+  region: "CN",
+  players: [ ]
+},
     {
-      id: "CNV1",
-      name: "Vaga LPL 1",
-      logo: "",
-      region: "CN",
-      power: 83,
-      players: [
-        { name: "CNV1 Top", lane: "Top", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV1 Jungle", lane: "Jungle", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV1 Mid", lane: "Mid", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV1 ADC", lane: "ADC", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV1 Support", lane: "Support", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false }
-      ]
+      id: "XLG",
+  name: "Xi Lai Gaming",
+  logo: "assets/img/teams/XLG.webp",
+  power: 60,
+  region: "CN",
+  players: [ ]
     },
     {
-      id: "CNV2",
-      name: "Vaga LPL 2",
-      logo: "",
-      region: "CN",
-      power: 83,
-      players: [
-        { name: "CNV2 Top", lane: "Top", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV2 Jungle", lane: "Jungle", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV2 Mid", lane: "Mid", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV2 ADC", lane: "ADC", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV2 Support", lane: "Support", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false }
-      ]
+      id: "OMG",
+  name: "Oh My God",
+  logo: "assets/img/teams/OMG.webp",
+  power: 60,
+  region: "CN",
+  players: [ ]
     },
     {
-      id: "CNV3",
-      name: "Vaga LPL 3",
-      logo: "",
-      region: "CN",
-      power: 83,
-      players: [
-        { name: "CNV3 Top", lane: "Top", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV3 Jungle", lane: "Jungle", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV3 Mid", lane: "Mid", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV3 ADC", lane: "ADC", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV3 Support", lane: "Support", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false }
-      ]
-    },
-    {
-      id: "CNV4",
-      name: "Vaga LPL 4",
-      logo: "",
-      region: "CN",
-      power: 83,
-      players: [
-        { name: "CNV4 Top", lane: "Top", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV4 Jungle", lane: "Jungle", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV4 Mid", lane: "Mid", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV4 ADC", lane: "ADC", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false },
-        { name: "CNV4 Support", lane: "Support", isStarter: true, over: 83, age: 20, nat: "cn", seasonK: 0, seasonD: 0, seasonA: 0, splitsInRegion: 0, isImport: false, isListed: false }
-      ]
+      id: "TE",
+  name: "Trace Esports",
+  logo: "assets/img/teams/TE.webp",
+  power: 60,
+  region: "CN",
+  players: [ ]
     }
   ],
 
