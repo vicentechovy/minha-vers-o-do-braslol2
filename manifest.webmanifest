@@ -1,0 +1,15 @@
+{
+  "name": "BRASLOL 2",
+  "short_name": "BRASLOL 2",
+  "description": "Simulador de carreira de League of Legends",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "icons": [
+    { "src": "assets/img/favicon.png", "sizes": "557x593", "type": "image/png", "purpose": "any" }
+  ]
+}
